@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Segment Player",
+  "version": "1.0",
+  "description": "Play specific segments of YouTube videos in a playlist.",
+  "permissions": ["storage", "sidePanel", "tabs"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "Open Segment Player"
+  }
+}

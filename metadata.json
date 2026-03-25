@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Segment Player",
+  "description": "A Chrome Extension to play specific segments of YouTube videos in a playlist.",
+  "requestFramePermissions": []
+}
